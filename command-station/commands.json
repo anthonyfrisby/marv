@@ -1,0 +1,74 @@
+{
+  "commands": [
+    {
+      "enabled": false,
+      "phrases": ["desktop 1", "switch to desktop 1", "go to desktop 1"],
+      "action": { "type": "space", "value": 1 }
+    },
+    {
+      "enabled": false,
+      "phrases": ["desktop 2", "switch to desktop 2", "go to desktop 2"],
+      "action": { "type": "space", "value": 2 }
+    },
+    {
+      "enabled": false,
+      "phrases": ["desktop 3", "switch to desktop 3", "go to desktop 3"],
+      "action": { "type": "space", "value": 3 }
+    },
+    {
+      "enabled": false,
+      "phrases": ["desktop 4", "switch to desktop 4", "go to desktop 4"],
+      "action": { "type": "space", "value": 4 }
+    },
+    {
+      "enabled": false,
+      "phrases": ["desktop 5", "switch to desktop 5", "go to desktop 5"],
+      "action": { "type": "space", "value": 5 }
+    },
+    {
+      "enabled": false,
+      "phrases": ["desktop 6", "switch to desktop 6", "go to desktop 6"],
+      "action": { "type": "space", "value": 6 }
+    },
+    {
+      "enabled": false,
+      "phrases": ["desktop 7", "switch to desktop 7", "go to desktop 7"],
+      "action": { "type": "space", "value": 7 }
+    },
+    {
+      "enabled": false,
+      "phrases": ["desktop 8", "switch to desktop 8", "go to desktop 8"],
+      "action": { "type": "space", "value": 8 }
+    },
+    {
+      "enabled": false,
+      "phrases": ["lock", "lock screen"],
+      "action": { "type": "lock" }
+    },
+    {
+      "enabled": false,
+      "phrases": ["mute", "unmute", "toggle mute"],
+      "action": { "type": "mute_toggle" }
+    },
+    {
+      "enabled": false,
+      "phrases": ["volume up", "louder"],
+      "action": { "type": "volume", "value": "up" }
+    },
+    {
+      "enabled": false,
+      "phrases": ["volume down", "quieter"],
+      "action": { "type": "volume", "value": "down" }
+    },
+    {
+      "enabled": false,
+      "phrases": ["play", "pause", "play pause"],
+      "action": { "type": "media", "value": "play_pause" }
+    },
+    {
+      "enabled": false,
+      "phrases": ["sleep", "sleep display", "display sleep"],
+      "action": { "type": "sleep_display" }
+    }
+  ]
+}
